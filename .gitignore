@@ -1,0 +1,85 @@
+# ========================================
+# Секреты и конфигурация
+# ========================================
+.env
+.env.local
+.env.*.local
+*.env
+credentials.json
+service-account.json
+token.pickle
+*.key
+*.pem
+*.p12
+
+# ========================================
+# Python
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ========================================
+# Docker
+# ========================================
+.dockerenv
+.dockerinit
+compose.override.yml
+*.dockerfile
+
+# ========================================
+# Временные файлы и артефакты
+# ========================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.cache/
+*.bak
+*.orig
+
+# ========================================
+# Выходные данные (игнорируем содержимое, но сохраняем структуру папок)
+# ========================================
+/output/*
+!/output/.gitkeep
+/input/*
+!/input/.gitkeep
+/cache/*
+!/cache/.gitkeep
+
+# ========================================
+# IDE и редакторы
+# ========================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.vscode/
+*.code-workspace
+.tags
+.tags_sorted_by_file

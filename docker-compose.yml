@@ -1,0 +1,12 @@
+services:
+  summarizer:
+    build: .
+    container_name: drive-summarizer
+    env_file:
+      - .env
+    volumes:
+      - ./output:/app/output
+    environment:
+      - FOLDER_ID=1x6EKNkVw6PlFVTr6cGrsVscmRuwqGrXd
+      - TZ=Europe/Moscow
+    restart: "no"
